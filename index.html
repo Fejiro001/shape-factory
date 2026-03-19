@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Oghenefejiro Stephanie Abere" />
+    <meta name="description" content="A shape manufacturing factory" />
+    <meta name="keywords" content="shapes, html, css, web, web development" />
+    <link rel="icon" href="./assets/media/favicon.png?v=2" type="image/x-icon" />
+    <title>Shape Factory</title>
+    <link rel="stylesheet" href="./assets/styles/style.css" media="all" />
+    <script src="./assets/script/app.js" defer type="module"></script>
+  </head>
+  <body>
+    <main class="container">
+      <section>
+        <div class="main-container">
+          <h1>Shape factory</h1>
+          <form>
+            <select name="shape-select" id="shape-select">
+              <option value="" disabled hidden selected>Shape</option>
+              <option value="Circle">Circle</option>
+              <option value="Square">Square</option>
+            </select>
+            <select name="colour-select" id="colour-select">
+              <option value="" disabled hidden selected>Colour</option>
+              <option value="Blue">Blue</option>
+              <option value="Green">Green</option>
+              <option value="Orange">Orange</option>
+              <option value="Pink">Pink</option>
+              <option value="Purple">Purple</option>
+            </select>
+            <input type="button" class="create-btn" value="Create" />
+          </form>
+          <div class="factory-container"></div>
+          <p class="instructions">Select a shape and colour to start</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

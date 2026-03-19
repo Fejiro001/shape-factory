@@ -1,0 +1,113 @@
+@import "reset.css";
+
+:root {
+  --background-color: #171820;
+  --primary-color: #ff7b00;
+  --secondary-color: #272a31;
+  --error-color: #cf1912;
+  --max-width: 1080px;
+  --radius: 8px;
+}
+
+.container {
+  max-width: min(100% - 30px, var(--max-width));
+  margin-inline: auto;
+}
+
+body {
+  background-color: var(--background-color);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.main-container {
+  h1,
+  form,
+  div {
+    margin-bottom: 2rem;
+  }
+}
+
+h1 {
+  font-size: 3.5rem;
+}
+
+.factory-container,
+select {
+  background-color: var(--secondary-color);
+  width: 100%;
+}
+
+.square,
+.factory-container,
+select,
+.create-btn {
+  border-radius: 3px;
+}
+
+form,
+.instructions {
+  font-size: 2rem;
+}
+
+form {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+select,
+.create-btn {
+  padding: 1rem;
+}
+
+select {
+  cursor: pointer;
+  color: #fff;
+}
+
+.create-btn {
+  background-color: var(--primary-color);
+  width: 25rem;
+  font-weight: 600;
+  color: #171820;
+  transition: all 0.3s ease-in-out;
+}
+
+.create-btn:hover {
+  background-color: #c56307;
+}
+
+.clear {
+  background-color: var(--error-color);
+  color: #fff;
+}
+
+.clear:hover {
+  background-color: #970e09;
+}
+
+.factory-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 100px);
+  min-width: 56rem;
+  width: 100%;
+  gap: 10px;
+  padding: 10px;
+  margin-top: 30px;
+  transform: rotateX(180deg);
+}
+
+.factory-container div {
+  height: 100px;
+  width: 100px;
+  cursor: pointer;
+}
+
+.circle {
+  border-radius: 50%;
+}
